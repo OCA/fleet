@@ -1,7 +1,7 @@
 # Copyright 2024 Tecnativa - Víctor Martínez
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl
 from odoo.exceptions import UserError
-from odoo.tests import Form
+from odoo.tests import Form, new_test_user
 from odoo.tools import mute_logger
 
 from .common import TestFleetVehicleLogFuelBase
@@ -38,6 +38,34 @@ class TestFleetVehicleLogFuelMisc(TestFleetVehicleLogFuelBase):
         self.assertFalse(fuel.service_id)
         fuel.button_todo()
         self.assertEqual(fuel.state, "todo")
+
+    def test_fleet_vehicle_log_fuel_done_by_officer(self):
+        officer = new_test_user(
+            self.env, login="fleet_officer", groups="fleet.fleet_group_user"
+        )
+        self.vehicle.driver_id = officer.partner_id
+        fuel = (
+            self.env["fleet.vehicle.log.fuel"]
+            .with_user(officer)
+            .create({"vehicle_id": self.vehicle.id, "amount": 50, "odometer": 1000})
+        )
+        fuel.button_running()
+        fuel.button_done()
+        self.assertEqual(fuel.state, "done")
+        self.assertTrue(fuel.sudo().service_id)
+        # Only fuel service types can be chosen in a fuel log
+        fuel_type = self.env["fleet.service.type"].create(
+            {"name": "Test fuel", "category": "fuel"}
+        )
+        repair = self.env["fleet.service.type"].create(
+            {"name": "Test repair", "category": "service"}
+        )
+        types = self.env["fleet.service.type"].search(
+            self.env["fleet.vehicle.log.fuel"]._domain_service_type_id()
+        )
+        self.assertIn(fuel.service_type_id, types)
+        self.assertIn(fuel_type, types)
+        self.assertNotIn(repair, types)
 
     def test_fleet_vehicle_log_fuel_onchange(self):
         # Check amount
