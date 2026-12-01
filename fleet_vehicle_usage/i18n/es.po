@@ -21,11 +21,9 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_view_form
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_view_kanban
 msgid ""
-"<span class=\"label label-primary\" attrs=\"{'invisible': [('in_use', '=', "
+"<span class=\"badge text-bg-primary\" attrs=\"{'invisible': [('in_use', '=', "
 "False)]}\">In use</span>"
 msgstr ""
-"<span class=\"label label-primary\" attrs=\"{'invisible': [('in_use', '=', "
-"False)]}\">En uso</span>"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__message_needaction
@@ -408,3 +406,10 @@ msgstr "Mensajes de la Página Web"
 #: model:ir.model.fields,help:fleet_vehicle_usage.field_fleet_vehicle_usage__website_message_ids
 msgid "Website communication history"
 msgstr "Historial de la comunicación en el sitio web"
+
+#~ msgid ""
+#~ "<span class=\"label label-primary\" attrs=\"{'invisible': [('in_use', "
+#~ "'=', False)]}\">In use</span>"
+#~ msgstr ""
+#~ "<span class=\"label label-primary\" attrs=\"{'invisible': [('in_use', "
+#~ "'=', False)]}\">En uso</span>"
