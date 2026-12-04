@@ -1,9 +1,10 @@
 [project]
 name = "odoo-addons-oca-fleet"
-version = "18.0.20261019.0"
+version = "18.0.20261204.0"
 dependencies = [
     "odoo-addon-fleet_vehicle_calendar_year==18.0.*",
     "odoo-addon-fleet_vehicle_category==18.0.*",
+    "odoo-addon-fleet_vehicle_category_analytic==18.0.*",
     "odoo-addon-fleet_vehicle_configuration==18.0.*",
     "odoo-addon-fleet_vehicle_fuel_capacity==18.0.*",
     "odoo-addon-fleet_vehicle_fuel_type_ethanol==18.0.*",
