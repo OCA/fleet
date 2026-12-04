@@ -1,11 +1,19 @@
 # Copyright 2026 - Arnaud LAYEC <arnaud.layec@akretion.com>
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
-from odoo import api, models
+from odoo import api, fields, models
 
 
 class AccountMoveLine(models.Model):
     _inherit = ["account.move.line"]
+
+    # inverse method to recompute the analytic line since the vehicle may change
+    # the distribution. Else we got inconsistency between analytic distribution and
+    # analytic lines.
+    vehicle_id = fields.Many2one(inverse="_inverse_vehicle_id")
+
+    def _inverse_vehicle_id(self):
+        self._inverse_analytic_distribution()
 
     @api.depends("vehicle_id")
     def _compute_analytic_distribution(self):
