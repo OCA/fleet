@@ -6,50 +6,60 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: fleet_vehicle_service_activity
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_service_activity.res_config_settings_view_form
+#, fuzzy
 msgid "<span> days before date service</span>"
-msgstr ""
+msgstr "<span> días antes da data do servizo</span>"
 
 #. module: fleet_vehicle_service_activity
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_service_activity.res_config_settings_view_form
+#, fuzzy
 msgid "<span>Create an activity </span>"
-msgstr ""
+msgstr "<span>Crear unha actividade </span>"
 
 #. module: fleet_vehicle_service_activity
 #: model:ir.model,name:fleet_vehicle_service_activity.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: fleet_vehicle_service_activity
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_service_activity.res_config_settings_view_form
+#, fuzzy
 msgid "Date Service Activity"
-msgstr ""
+msgstr "Data da actividade do servizo"
 
 #. module: fleet_vehicle_service_activity
 #: model:ir.model.fields,field_description:fleet_vehicle_service_activity.field_res_config_settings__delay_alert_service
+#, fuzzy
 msgid "Delay activity service outdated"
-msgstr ""
+msgstr "Atrasar a alerta de servizo desactualizado"
 
 #. module: fleet_vehicle_service_activity
 #: model:ir.actions.server,name:fleet_vehicle_service_activity.ir_cron_service_date_activity_generator_ir_actions_server
+#, fuzzy
 msgid "Fleet: Generate service date activity"
-msgstr ""
+msgstr "Flota: Xerar actividade de data de servizo"
 
 #. module: fleet_vehicle_service_activity
 #: model:mail.activity.type,name:fleet_vehicle_service_activity.mail_act_fleet_service_to_check
+#, fuzzy
 msgid "Service to Check"
-msgstr ""
+msgstr "Servizo para comprobar"
 
 #. module: fleet_vehicle_service_activity
 #: model:ir.model,name:fleet_vehicle_service_activity.model_fleet_vehicle_log_services
+#, fuzzy
 msgid "Services for vehicles"
-msgstr ""
+msgstr "Servizos para os vehículos"
