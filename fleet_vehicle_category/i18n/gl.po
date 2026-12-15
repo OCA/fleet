@@ -6,91 +6,112 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: fleet_vehicle_category
 #: model:ir.ui.menu,name:fleet_vehicle_category.fleet_vehicle_category_menu
+#, fuzzy
 msgid "Categories"
-msgstr ""
+msgstr "Categorías"
 
 #. module: fleet_vehicle_category
 #: model:ir.model.fields,field_description:fleet_vehicle_category.field_fleet_vehicle_category__name
+#, fuzzy
 msgid "Category"
-msgstr ""
+msgstr "Categoría"
 
 #. module: fleet_vehicle_category
 #: model:ir.model,name:fleet_vehicle_category.model_fleet_vehicle_category
+#, fuzzy
 msgid "Classification of vehicle, eg. tow truck, ambulance, trailer, boat"
 msgstr ""
+"Clasificación do vehículo, p. ex. camión grúa, ambulancia, remolque, "
+"embarcación"
 
 #. module: fleet_vehicle_category
 #: model_terms:ir.actions.act_window,help:fleet_vehicle_category.fleet_vehicle_category_act_window
+#, fuzzy
 msgid "Create a new vehicle category"
-msgstr ""
+msgstr "Cree unha nova categoría de vehículo"
 
 #. module: fleet_vehicle_category
 #: model:ir.model.fields,field_description:fleet_vehicle_category.field_fleet_vehicle_category__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: fleet_vehicle_category
 #: model:ir.model.fields,field_description:fleet_vehicle_category.field_fleet_vehicle_category__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: fleet_vehicle_category
 #: model:ir.model.fields,field_description:fleet_vehicle_category.field_fleet_vehicle_category__description
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_category.fleet_vehicle_category_view_form
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: fleet_vehicle_category
 #: model:ir.model.fields,field_description:fleet_vehicle_category.field_fleet_vehicle_category__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: fleet_vehicle_category
 #: model:ir.model.fields,help:fleet_vehicle_category.field_fleet_vehicle__vehicle_category_id
 #: model:ir.model.fields,help:fleet_vehicle_category.field_fleet_vehicle_category__name
+#, fuzzy
 msgid "Eg. Tow truck, Ambulance, Trailer, Boat"
-msgstr ""
+msgstr "Ex. camión de remolque, ambulancia, remolque, embarcación"
 
 #. module: fleet_vehicle_category
 #: model:ir.model.fields,field_description:fleet_vehicle_category.field_fleet_vehicle_category__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: fleet_vehicle_category
 #: model:ir.model.fields,field_description:fleet_vehicle_category.field_fleet_vehicle_category__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: fleet_vehicle_category
 #: model:ir.model.fields,field_description:fleet_vehicle_category.field_fleet_vehicle_category__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: fleet_vehicle_category
 #: model:ir.model,name:fleet_vehicle_category.model_fleet_vehicle
+#, fuzzy
 msgid "Vehicle"
-msgstr ""
+msgstr "Vehículo"
 
 #. module: fleet_vehicle_category
 #: model:ir.actions.act_window,name:fleet_vehicle_category.fleet_vehicle_category_act_window
 #: model:ir.model.fields,field_description:fleet_vehicle_category.field_fleet_vehicle__vehicle_category_id
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_category.fleet_vehicle_category_view_form
+#, fuzzy
 msgid "Vehicle Category"
-msgstr ""
+msgstr "Categoría do vehículo"
 
 #. module: fleet_vehicle_category
 #: model_terms:ir.actions.act_window,help:fleet_vehicle_category.fleet_vehicle_category_act_window
+#, fuzzy
 msgid ""
 "You can define several categories (e.g. tow truck, ambulance, trailer, boat)"
 " for each vehicle."
 msgstr ""
+"Pode definir varias categorías (ex. camión de remolque, ambulancia, "
+"remolque, embarcación) para cada vehículo."
