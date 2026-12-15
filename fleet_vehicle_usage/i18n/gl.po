@@ -6,381 +6,458 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_view_form
+#, fuzzy
 msgid "<span class=\"badge text-bg-primary\" invisible=\"not in_use\">In use</span>"
 msgstr ""
+"<span class=\"badge text-bg-primary\" invisible=\"not in_use\">En uso</span>"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_ids
+#, fuzzy
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_exception_decoration
+#, fuzzy
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Indicador de excepción de actividade"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_state
+#, fuzzy
 msgid "Activity State"
-msgstr ""
+msgstr "Estado da actividade"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_type_icon
+#, fuzzy
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona do tipo de actividade"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields.selection,name:fleet_vehicle_usage.selection__fleet_vehicle_usage__state__cancel
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "Cancelled"
-msgstr ""
+msgstr "Cancelado"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.actions.act_window,help:fleet_vehicle_usage.fleet_vehicle_usage_action
 #: model_terms:ir.actions.act_window,help:fleet_vehicle_usage.fleet_vehicle_usage_action_from_vehicle
+#, fuzzy
 msgid "Click to create a Fleet Vehicle Usage."
-msgstr ""
+msgstr "Faga clic para crear un uso de vehículo de frota."
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__partner_id
+#, fuzzy
 msgid "Destination"
-msgstr ""
+msgstr "Destino"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__user_id
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "Driver"
-msgstr ""
+msgstr "Condutor"
 
 #. module: fleet_vehicle_usage
 #. odoo-python
 #: code:addons/fleet_vehicle_usage/models/fleet_vehicle_usage.py:0
+#, fuzzy
 msgid "Every driver can only drive a vehicle at once!"
-msgstr ""
+msgstr "Cada condutor só pode conducir un vehículo á vez!"
 
 #. module: fleet_vehicle_usage
 #. odoo-python
 #: code:addons/fleet_vehicle_usage/models/fleet_vehicle_usage.py:0
+#, fuzzy
 msgid "Every vehicle can only be picked once at the same time!"
-msgstr ""
+msgstr "Cada vehículo só se pode recoller unha vez ao mesmo tempo!"
 
 #. module: fleet_vehicle_usage
 #: model:ir.actions.act_window,name:fleet_vehicle_usage.fleet_vehicle_usage_action
 #: model:ir.actions.act_window,name:fleet_vehicle_usage.fleet_vehicle_usage_action_from_vehicle
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__name
+#, fuzzy
 msgid "Fleet Vehicle Usage"
-msgstr ""
+msgstr "Uso de vehículo"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,help:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_type_icon
+#, fuzzy
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "Group By..."
-msgstr ""
+msgstr "Agrupar por..."
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_exception_icon
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,help:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_exception_icon
+#, fuzzy
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona para indicar unha actividade de excepción."
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,help:fleet_vehicle_usage.field_fleet_vehicle_usage__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,help:fleet_vehicle_usage.field_fleet_vehicle_usage__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle__in_use
 #: model:ir.model.fields.selection,name:fleet_vehicle_usage.selection__fleet_vehicle_usage__state__in_use
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "In Use"
-msgstr ""
+msgstr "En uso"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_view_kanban
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_view_search
+#, fuzzy
 msgid "In use"
-msgstr ""
+msgstr "En uso"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__my_activity_date_deadline
+#, fuzzy
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Data límite da miña actividade"
 
 #. module: fleet_vehicle_usage
 #. odoo-python
 #: code:addons/fleet_vehicle_usage/models/fleet_vehicle_usage.py:0
 #: model:ir.model.fields.selection,name:fleet_vehicle_usage.selection__fleet_vehicle_usage__state__draft
+#, fuzzy
 msgid "New"
-msgstr ""
+msgstr "Novo"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_calendar_event_id
+#, fuzzy
 msgid "Next Activity Calendar Event"
-msgstr ""
+msgstr "Seguinte evento no calendario de actividades."
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_date_deadline
+#, fuzzy
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Data límite da seguinte actividade"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_summary
+#, fuzzy
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumo da seguinte actividade"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_type_id
+#, fuzzy
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo da seguinte actividade"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "Not Returned"
-msgstr ""
+msgstr "Non devolto"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__notes
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_form
+#, fuzzy
 msgid "Notes"
-msgstr ""
+msgstr "Notas"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,help:fleet_vehicle_usage.field_fleet_vehicle_usage__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,help:fleet_vehicle_usage.field_fleet_vehicle_usage__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_form
+#, fuzzy
 msgid "Pick"
-msgstr ""
+msgstr "Preparar"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__picking_user_id
+#, fuzzy
 msgid "Picked up by"
-msgstr ""
+msgstr "Recollido por"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__date_picking
+#, fuzzy
 msgid "Picking Date"
-msgstr ""
+msgstr "Data de recollida"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "Picking Date by Month"
-msgstr ""
+msgstr "Data de recollida por mes"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "Picking Month"
-msgstr ""
+msgstr "Mes de recollida"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields.selection,name:fleet_vehicle_usage.selection__fleet_vehicle_usage__state__reserved
+#, fuzzy
 msgid "Reserved"
-msgstr ""
+msgstr "Reservado"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_user_id
+#, fuzzy
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_form
+#, fuzzy
 msgid "Return"
-msgstr ""
+msgstr "Devolver"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__date_return
+#, fuzzy
 msgid "Return Date"
-msgstr ""
+msgstr "Data de devolución"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields.selection,name:fleet_vehicle_usage.selection__fleet_vehicle_usage__state__returned
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "Returned"
-msgstr ""
+msgstr "Devolto"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__return_user_id
+#, fuzzy
 msgid "Returned by"
-msgstr ""
+msgstr "Devolto por"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__state
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,help:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_state
+#, fuzzy
 msgid ""
 "Status based on activities\n"
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "To Pick"
-msgstr ""
+msgstr "Para recoller"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,help:fleet_vehicle_usage.field_fleet_vehicle_usage__activity_exception_decoration
+#, fuzzy
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividade de excepción no rexistro."
 
 #. module: fleet_vehicle_usage
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_view_form
+#, fuzzy
 msgid "Usage"
-msgstr ""
+msgstr "Uso"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle__usage_ids
 #: model:ir.ui.menu,name:fleet_vehicle_usage.menu_fleet_vehicle_usage_action
+#, fuzzy
 msgid "Usages"
-msgstr ""
+msgstr "Usos"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model,name:fleet_vehicle_usage.model_fleet_vehicle
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__vehicle_id
 #: model_terms:ir.ui.view,arch_db:fleet_vehicle_usage.fleet_vehicle_usage_search
+#, fuzzy
 msgid "Vehicle"
-msgstr ""
+msgstr "Vehículo"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model,name:fleet_vehicle_usage.model_fleet_vehicle_usage
+#, fuzzy
 msgid "Vehicle Usage"
-msgstr ""
+msgstr "Uso de vehículo"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,field_description:fleet_vehicle_usage.field_fleet_vehicle_usage__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: fleet_vehicle_usage
 #: model:ir.model.fields,help:fleet_vehicle_usage.field_fleet_vehicle_usage__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
