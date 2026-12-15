@@ -39,6 +39,35 @@ class TestFleetVehicleLogFuelMisc(TestFleetVehicleLogFuelBase):
         fuel.button_todo()
         self.assertEqual(fuel.state, "todo")
 
+    def test_editing_receipt_amount_keeps_the_entered_total(self):
+        fuel_form = Form(
+            self.env["fleet.vehicle.log.fuel"].with_context(
+                default_vehicle_id=self.vehicle.id
+            )
+        )
+        fuel_form.liter = 40
+        fuel_form.price_per_liter = 1.5
+        self.assertEqual(fuel_form.amount, 60)
+
+        for amount, price_per_liter in [(64, 1.6), (64.01, 1.60025)]:
+            with self.subTest(amount=amount):
+                fuel_form.amount = amount
+                self.assertEqual(fuel_form.amount, amount)
+                self.assertEqual(fuel_form.liter, 40)
+                self.assertAlmostEqual(fuel_form.price_per_liter, price_per_liter)
+
+    def test_entering_amount_after_unit_price_computes_liters(self):
+        fuel_form = Form(
+            self.env["fleet.vehicle.log.fuel"].with_context(
+                default_vehicle_id=self.vehicle.id
+            )
+        )
+        fuel_form.price_per_liter = 1.5
+        fuel_form.amount = 75
+        self.assertEqual(fuel_form.liter, 50)
+        self.assertEqual(fuel_form.price_per_liter, 1.5)
+        self.assertEqual(fuel_form.amount, 75)
+
     def test_fleet_vehicle_log_fuel_onchange(self):
         # Check amount
         fuel_form_1 = Form(

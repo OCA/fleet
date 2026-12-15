@@ -75,17 +75,18 @@ class FleetVehicleLogFuel(models.Model):
         comodel_name="fleet.vehicle.log.services", readonly=True, copy=False
     )
 
-    @api.onchange("liter", "price_per_liter", "amount")
+    def _round_fuel_amount(self, amount):
+        return self.currency_id.round(amount) if self.currency_id else round(amount, 2)
+
+    @api.onchange("liter", "price_per_liter")
     def _onchange_liter_price_amount(self):
         liter = float(self.liter)
         price_per_liter = float(self.price_per_liter)
         amount = float(self.amount)
-        if (
-            liter > 0
-            and price_per_liter > 0
-            and round(liter * price_per_liter, 2) != amount
-        ):
-            self.amount = round(liter * price_per_liter, 2)
+        if liter > 0 and price_per_liter > 0:
+            total = self._round_fuel_amount(liter * price_per_liter)
+            if amount != total:
+                self.amount = total
         elif amount > 0 and liter > 0 and round(amount / liter, 2) != price_per_liter:
             self.price_per_liter = round(amount / liter, 2)
         elif (
@@ -94,6 +95,15 @@ class FleetVehicleLogFuel(models.Model):
             and round(amount / price_per_liter, 2) != liter
         ):
             self.liter = round(amount / price_per_liter, 2)
+
+    @api.onchange("amount")
+    def _onchange_amount(self):
+        if self.liter:
+            total = self._round_fuel_amount(self.liter * self.price_per_liter)
+            if self.amount != total:
+                self.price_per_liter = self.amount / self.liter
+        elif self.price_per_liter:
+            self.liter = self.amount / self.price_per_liter
 
     @api.depends("odometer_id", "odometer_id.value")
     def _compute_odometer(self):
